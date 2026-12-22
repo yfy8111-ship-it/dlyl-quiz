@@ -1,4 +1,4 @@
-const CACHE_NAME = 'circuit-quiz-pwa-v13';
+const CACHE_NAME = 'circuit-quiz-pwa-v14';
 const ASSETS = ['./', './index.html', './big.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
